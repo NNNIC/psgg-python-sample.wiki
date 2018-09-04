@@ -24,8 +24,8 @@ Welcome to the psgg-python-sample wiki!
 
 3. Create a new state and connect.<br>
 > Create a new state and input "printf("Hello!"); in 'init' cell.
->> ![i1](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i1.png)
->> ![i2](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i2.png)
+>> ![i1](https://github.com/NNNIC/psgg-python-sample/raw/master/wiki/i1.png)
+>> ![i2](https://github.com/NNNIC/psgg-python-sample/raw/master/wiki/i2.png)
 
 4. Create a branch situation.
 > (1) Create as below.
