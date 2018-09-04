@@ -19,12 +19,11 @@ Welcome to the psgg-python-sample wiki!
 
 ### 2. Copy reference files and check if it works.<br>
 > Copy psgg-c-sample/reference/Test.py to c:\hoge<br>
-> Open Test.py using IDLE and run then the shell shows ""
-> Double-click "make.bat" in c:\hoge then the batch shows "Hello!" as result of compiling and running.<br>
->> ![i0](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i0.png)
+> Open Test.py using IDLE and run then the shell shows as below.
+>> ![i0](https://github.com/NNNIC/psgg-python-sample/raw/master/wiki/i0.png)
 
 3. Create a new state and connect.<br>
-> Create a new state and input "printf("Hello again!!"); in 'init' cell.
+> Create a new state and input "printf("Hello!"); in 'init' cell.
 >> ![i1](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i1.png)
 >> ![i2](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/i2.png)
 
