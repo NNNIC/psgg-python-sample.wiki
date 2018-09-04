@@ -29,17 +29,14 @@ Welcome to the psgg-python-sample wiki!
 
 4. Create a branch situation.
 > (1) Create as below.
->> <img src="https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/b1.png" width="100%" />
+>> <img src="https://github.com/NNNIC/psgg-python-sample/raw/master/wiki/b0.png" width="100%" />
 > (2) Open "implement source" and input code below.
 >> 
 <pre>
-static void set_yes_or_no()
-{
-	srand((unsigned)time(NULL));
-	int r = rand();
-	printf("rand = %d\n",r );
-	m_bYesNo = ((r % 2) == 0);
-}
+    def select_yes_or_no(self) :
+        i = random.randrange(10)   # Note: import random 
+        print(i)
+        self.m_bYesNo = i % 2 == 0
 </pre>
-> (3) make.bat
->> ![b2](https://github.com/NNNIC/psgg-c-sample/raw/master/wiki/b2.png)
+> (3) run Test.py
+>> ![b2](https://github.com/NNNIC/psgg-python-sample/raw/master/wiki/b1.png)
