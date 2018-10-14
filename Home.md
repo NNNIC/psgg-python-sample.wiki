@@ -1,6 +1,10 @@
 Welcome to the psgg-python-sample wiki!
 
 
+# NOTE
+
+The below is using pre-release version.
+
 ## Environment
 
 - Windows 10 
